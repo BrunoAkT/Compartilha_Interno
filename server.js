@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 const app = express();
-const PORT = 3000;
+const PORT = 3001;
 const PASTA_UPLOADS = path.join(__dirname, 'uploads');
 const TEMPO_LIMITE_MS = 5 * 60 * 1000; // 5 minutos em milissegundos
 
